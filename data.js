@@ -6,14 +6,14 @@ const SERVER_CONFIG = {
   name: "Zetriad Legend",
   tagline: "RPG Survival • Custom Skills • Contract & Rank System",
   ip: "zetriad.my.id",
-  port: "25666",
+  port: "19132",
   contacts: {
     whatsappGroup: "https://chat.whatsapp.com/Hsl0jpQO1C84eMg98ZXn4A",
     whatsappGroupLabel: "Grup WhatsApp",
-    discord: "https://discord.gg/GANTI_LINK_DISCORD",
+    discord: "https://discord.gg/HvBZSWN2Hz",
     discordLabel: "Discord Server",
-    ownerPhone: "6283150082652", // Format internasional tanpa + (contoh: 6283150082652)
-    ownerDisplay: "+62 831-5008-2652",
+    ownerPhone: "6285142447587", // Format internasional tanpa + (contoh: 6283150082652)
+    ownerDisplay: "+62 851-4244-7587",
     ownerName: "Owner Zetriad"
   }
 };
